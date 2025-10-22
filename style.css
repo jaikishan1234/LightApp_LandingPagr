@@ -1,0 +1,580 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #0A0A0B;
+  overflow-x: hidden;
+}
+
+nav {
+  position: relative;
+  z-index: 9;
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 0;
+  flex-direction: row;
+}
+nav #logo {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+nav #logo:hover {
+  background-color: #292D30;
+}
+nav #links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row;
+  color: #f9f9ff;
+}
+nav #links > * {
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+nav #links > *:hover {
+  cursor: pointer;
+  color: #c2c4c9;
+}
+nav #btn-s {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-direction: row;
+  color: #f9f9ff;
+}
+nav #btn-s h4 {
+  font-weight: 300;
+  cursor: pointer;
+  padding: 0.7rem 1rem;
+  border-radius: 0.7rem;
+}
+nav #btn-s button {
+  padding: 0.7rem 1rem;
+  border-radius: 0.7rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+nav #btn-s > *:hover {
+  background-color: rgba(123, 125, 130, 0.6274509804);
+  color: white;
+}
+
+main #hero {
+  position: relative;
+  width: 100%;
+  padding: 5rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: column;
+}
+main #hero > img {
+  position: absolute;
+  top: 0;
+  width: 90%;
+  transform: translateY(-25%);
+}
+main #hero #container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  padding: 3rem;
+}
+main #hero #container img {
+  width: 8rem;
+}
+main #hero #container h2 {
+  font-size: 4rem;
+}
+main #hero #container p {
+  font-size: 2rem;
+  width: 50%;
+  text-align: center;
+  color: #292D30;
+}
+main #hero #container button {
+  position: relative;
+  z-index: 9;
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  background-color: black;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+main #hero #container button:hover {
+  background-color: #212528;
+}
+main #hero #container #container-bg {
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+main #era {
+  width: 100%;
+  padding: 8rem 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-direction: column;
+  color: white;
+  overflow: hidden;
+}
+main #era > * {
+  position: relative;
+  z-index: 9;
+}
+main #era img {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+}
+main #era button {
+  border: 2px solid white;
+  outline: none;
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  background: transparent;
+  color: white;
+}
+main #era h1 {
+  text-align: center;
+  font-size: 4rem;
+  width: 40%;
+  line-height: 1.5ch;
+}
+main #era p {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #6C7D82;
+  width: 30%;
+  line-height: 2ch;
+}
+main #chill {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  flex-direction: row;
+}
+main #chill #inner {
+  position: absolute;
+  top: 0;
+  width: 70%;
+}
+main #chill #globe {
+  width: 70%;
+}
+main #timeline {
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row;
+}
+main #timeline #left {
+  color: white;
+  width: 45%;
+}
+main #timeline #left h5 {
+  font-size: 1rem;
+  color: #7B7B7B;
+}
+main #timeline #left h2 {
+  font-size: 3rem;
+}
+main #timeline #left p {
+  color: #7B7B7B;
+  font-size: 1.2rem;
+}
+main #timeline #left #more {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+main #timeline #left #more .info {
+  width: 45%;
+  padding: 1rem 0;
+}
+main #timeline #left #more .info h4 {
+  font-size: 1.1rem;
+}
+main #timeline #left #more .info p {
+  color: #7B7B7B;
+}
+main #timeline #left h4 {
+  font-size: 1rem;
+}
+main #timeline img {
+  width: 45%;
+}
+main #profile {
+  position: relative;
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row;
+}
+main #profile img {
+  width: 45%;
+}
+main #profile #right {
+  width: 45%;
+}
+main #profile #right h5 {
+  font-size: 1.3rem;
+  color: #7B7B7B;
+}
+main #profile #right h2 {
+  font-size: 3rem;
+  color: white;
+}
+main #profile #right p {
+  font-size: 1.1rem;
+  color: #7B7B7B;
+}
+main #profile #solar {
+  position: absolute;
+  top: -30%;
+  right: -20%;
+}
+main #social {
+  position: relative;
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row;
+}
+main #social img {
+  width: 45%;
+}
+main #social #left {
+  width: 45%;
+}
+main #social #left h5 {
+  font-size: 1.3rem;
+  color: #7B7B7B;
+}
+main #social #left h2 {
+  font-size: 3rem;
+  color: white;
+}
+main #social #left p {
+  font-size: 1.1rem;
+  color: #7B7B7B;
+}
+main #social #solar {
+  position: absolute;
+  top: -40%;
+  left: -20%;
+}
+main #protocol {
+  padding: 4rem;
+  color: white;
+}
+main #protocol h4 {
+  color: #7B7B7B;
+  font-size: 1rem;
+}
+main #protocol h2 {
+  font-size: 3rem;
+}
+main #protocol #container {
+  padding: 2rem 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 2rem;
+  flex-direction: row;
+}
+main #protocol #container .more {
+  width: 32%;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 2rem;
+}
+main #protocol #container .card {
+  padding: 2rem;
+  width: 32%;
+  background-color: #0E0F10;
+  border: 1px solid gray;
+  border-radius: 1rem;
+}
+main #protocol #container .card h2 {
+  font-size: 1.7rem;
+}
+main #protocol #container .card img {
+  width: 100%;
+}
+main #protocol #container #up,
+main #protocol #container #down {
+  width: 100%;
+}
+main #last {
+  overflow: hidden;
+  position: relative;
+  padding: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-direction: column;
+}
+main #last img,
+main #last h2,
+main #last button {
+  position: relative;
+  z-index: 2;
+}
+main #last img {
+  width: 7rem;
+}
+main #last h2 {
+  font-size: 4rem;
+  text-align: center;
+}
+main #last button {
+  position: relative;
+  z-index: 9;
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  background-color: black;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+main #last button:hover {
+  background-color: #212528;
+}
+main #last #bg {
+  position: absolute;
+  bottom: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  z-index: 1;
+}
+
+.footer {
+  background-color: #0f0f0f;
+  color: #b5b5b5;
+  padding: 3rem 2rem;
+  font-family: "Inter", sans-serif;
+}
+.footer .footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid #222;
+  padding-bottom: 2rem;
+}
+.footer .footer-brand {
+  flex: 1 1 200px;
+  margin-bottom: 2rem;
+}
+.footer .footer-brand .logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.footer .footer-brand .logo img {
+  width: 35px;
+  height: 35px;
+  margin-right: 0.5rem;
+}
+.footer .footer-brand .logo span {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 500;
+}
+.footer .footer-brand .socials {
+  display: flex;
+  gap: 1rem;
+}
+.footer .footer-brand .socials a {
+  color: #b5b5b5;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+.footer .footer-brand .socials a:hover {
+  color: #fff;
+}
+.footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  flex: 2;
+}
+.footer .footer-links .footer-column h4 {
+  color: #8a8a8a;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05rem;
+}
+.footer .footer-links .footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+.footer .footer-links .footer-column ul li {
+  margin-bottom: 0.5rem;
+}
+.footer .footer-links .footer-column ul li a {
+  color: #b5b5b5;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer .footer-links .footer-column ul li a:hover {
+  color: #fff;
+}
+.footer .footer-bottom {
+  text-align: left;
+  padding-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #8a8a8a;
+}
+@media (max-width: 768px) {
+  .footer .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer .footer-links {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 900px) {
+  nav {
+    justify-content: start;
+  }
+  nav #links,
+  nav #btn-s {
+    display: none;
+  }
+  main #hero {
+    padding: 2rem 0;
+  }
+  main #hero > img {
+    top: 25%;
+    width: 200%;
+  }
+  main #hero #container h2 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+  main #hero #container p {
+    font-size: 1.5rem;
+    width: 100%;
+  }
+  main #hero #container #container-bg {
+    top: 25%;
+    width: 130%;
+  }
+  main #era h1 {
+    font-size: 2rem;
+    width: 80%;
+  }
+  main #era p {
+    font-size: 1.2rem;
+    width: 80%;
+  }
+  main #timeline {
+    flex-direction: column;
+  }
+  main #timeline img {
+    width: 100%;
+  }
+  main #timeline #left {
+    width: 100%;
+  }
+  main #profile {
+    flex-direction: column-reverse;
+  }
+  main #profile img {
+    width: 100%;
+  }
+  main #profile #right {
+    width: 100%;
+  }
+  main #profile #solar {
+    display: none;
+  }
+  main #social {
+    flex-direction: column;
+  }
+  main #social img {
+    width: 100%;
+  }
+  main #social #left {
+    width: 100%;
+  }
+  main #social #solar {
+    display: none;
+  }
+  main #protocol {
+    padding: 1rem;
+  }
+  main #protocol #container {
+    flex-direction: column;
+  }
+  main #protocol #container .card,
+  main #protocol #container .more {
+    width: 100%;
+  }
+  main #last {
+    padding: 5rem 2rem;
+  }
+  main #last h2 {
+    color: white;
+  }
+  main #last #bg {
+    display: none;
+  }
+  main #last .txt {
+    font-size: 2rem;
+  }
+}/*# sourceMappingURL=style.css.map */
